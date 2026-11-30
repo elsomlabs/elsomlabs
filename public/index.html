@@ -78,7 +78,6 @@ p{margin:0}
   .top.over-hero #nav > a[href="#services"],
   .top.over-hero #nav > a[href="#work"],
   .top.over-hero #nav > a[href="#process"],
-  .top.over-hero #nav > a[href="#pricing"],
   .top.over-hero #nav > a[href="#contact"]{color:#fff;opacity:1;text-shadow:0 1px 12px rgba(0,0,0,.45)}
   .top.over-hero #nav > a[href="#services"]:hover,
   .top.over-hero #nav > a[href="#services"]:focus,
@@ -86,12 +85,10 @@ p{margin:0}
   .top.over-hero #nav > a[href="#work"]:focus,
   .top.over-hero #nav > a[href="#process"]:hover,
   .top.over-hero #nav > a[href="#process"]:focus,
-  .top.over-hero #nav > a[href="#pricing"]:hover,
-  .top.over-hero #nav > a[href="#pricing"]:focus,
   .top.over-hero #nav > a[href="#contact"]:hover,
   .top.over-hero #nav > a[href="#contact"]:focus{color:#C4B5FD}
-  #herotest .hero-top-scrim{display:block;position:absolute;left:0;right:0;top:0;height:160px;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))}
-  #herotest>.wrap{position:relative;z-index:2}
+  #hero .hero-top-scrim{display:block;position:absolute;left:0;right:0;top:0;height:160px;z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,0))}
+  #hero>.wrap{position:relative;z-index:2}
 }
 .hero-top-scrim{display:none}
 
@@ -120,32 +117,32 @@ section > .wrap{width:100%}
 .eyebrow b{color:var(--signal-text);font-weight:500}
 #hero .eyebrow .brand,#herotest .eyebrow .brand{text-transform:none}
 .h-xl{font:600 clamp(44px,5.7vw,86px)/.95 var(--sans);letter-spacing:-.055em;margin-top:24px}
-#hero .h-xl{font-family:var(--display);font-weight:500}
+#herotest .h-xl{font-family:var(--display);font-weight:500}
 .h-lg{font:600 clamp(40px,5.6vw,76px)/.96 var(--sans);letter-spacing:-.05em;margin-top:20px}
 #services{padding-block:104px 136px}
 .lead{margin-top:28px;font-size:clamp(17px,1.4vw,19px);color:var(--ink-muted);max-width:480px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 #hero .eyebrow,#herotest .eyebrow{margin-top:28px}
-#hero{background:#000;overflow:hidden}
-#hero .ht-frame{position:absolute;right:clamp(8px,4vw,56px);top:50%;transform:translateY(-50%);z-index:2;max-height:92vh;max-width:min(48vw,640px);pointer-events:none}
-#hero .ht-bust{display:block;max-height:92vh;max-width:100%;width:auto;height:auto;object-fit:contain}
-@media (max-width:860px){#hero .ht-frame{max-width:min(70vw,420px);opacity:.55;z-index:1}}
-#hero .hero-img{display:none}
+#herotest{background:#000;overflow:hidden}
+#herotest .ht-frame{position:absolute;right:clamp(8px,4vw,56px);top:50%;transform:translateY(-50%);z-index:2;max-height:92vh;max-width:min(48vw,640px);pointer-events:none}
+#herotest .ht-bust{display:block;max-height:92vh;max-width:100%;width:auto;height:auto;object-fit:contain}
+@media (max-width:860px){#herotest .ht-frame{max-width:min(70vw,420px);opacity:.55;z-index:1}}
+#herotest .hero-img{display:none}
 @media (min-width:1024px){
-  #hero{position:relative;width:100%;height:100vh;min-height:640px;margin:0;padding:0;overflow:hidden;background:#4C1D95;display:block}
-  #hero .ht-frame{display:none}
-  #hero .hero-img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center;z-index:0;pointer-events:none}
-  #hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.14) 34%,rgba(0,0,0,0) 52%)}
-  #hero>.wrap{position:absolute;z-index:2;left:clamp(120px,16vw,280px);bottom:36%;width:min(48vw,560px);max-width:min(48vw,560px);margin:0;padding:0;box-sizing:border-box}
-  #hero .col{max-width:none;width:100%}
-  #hero .eyebrow{margin-top:0;font-size:15px}
+  #herotest{position:relative;width:100%;height:100vh;min-height:640px;margin:0;padding:0;overflow:hidden;background:#4C1D95;display:block}
+  #herotest .ht-frame{display:none}
+  #herotest .hero-img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center;z-index:0;pointer-events:none}
+  #herotest::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.14) 34%,rgba(0,0,0,0) 52%)}
+  #herotest>.wrap{position:absolute;z-index:2;left:clamp(120px,16vw,280px);bottom:36%;width:min(48vw,560px);max-width:min(48vw,560px);margin:0;padding:0;box-sizing:border-box}
+  #herotest .col{max-width:none;width:100%}
+  #herotest .eyebrow{margin-top:0;font-size:15px}
   /* exact two lines — each .hline is one locked line */
-  #hero .h-xl{font-size:clamp(34px,3.1vw,56px);margin-top:22px}
-  #hero .h-xl .hline{display:block;white-space:nowrap}
-  #hero .lead{font-size:clamp(17px,1.35vw,20px);max-width:none;margin-top:24px}
-  #hero .ctas{margin-top:32px;gap:14px}
-  #hero .ctas .btn{height:46px;padding:0 22px;font-size:15px}
-  #hero .col>.eyebrow:last-child{margin-top:24px;font-size:15px}
+  #herotest .h-xl{font-size:clamp(34px,3.1vw,56px);margin-top:22px}
+  #herotest .h-xl .hline{display:block;white-space:nowrap}
+  #herotest .lead{font-size:clamp(17px,1.35vw,20px);max-width:none;margin-top:24px}
+  #herotest .ctas{margin-top:32px;gap:14px}
+  #herotest .ctas .btn{height:46px;padding:0 22px;font-size:15px}
+  #herotest .col>.eyebrow:last-child{margin-top:24px;font-size:15px}
 }
 .grad{display:inline-block;padding-bottom:.16em;margin-bottom:-.16em;background:linear-gradient(100deg,var(--violet),var(--signal-text));-webkit-background-clip:text;background-clip:text;color:transparent}
 
@@ -560,52 +557,6 @@ dialog::backdrop{background:rgba(3,3,6,.7);backdrop-filter:blur(10px);-webkit-ba
 html{background:#060507}
 #bgfx{position:fixed;inset:0;width:100%;height:100%;z-index:-2;display:block;background:#060507}
 
-.plans{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
-.plan{position:relative;display:flex;flex-direction:column;padding:26px;border-radius:18px;border:1px solid var(--line);background:rgba(12,12,18,.62);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:border-color .3s,transform .5s var(--ease)}
-.plan:hover{border-color:var(--line-2);transform:translateY(-3px)}
-.plan.hot{border-color:rgba(147,51,234,.6);background:linear-gradient(180deg,rgba(147,51,234,.10),rgba(12,12,18,.7) 45%)}
-.plan .badge{position:absolute;top:-11px;left:26px;padding:5px 10px;border-radius:999px;background:var(--signal);color:#fff;font:600 11px/1 var(--sans);letter-spacing:.02em}
-.plan h3{font:600 20px/1.2 var(--sans);letter-spacing:-.025em}
-.plan .pb{margin-top:8px;font-size:14px;line-height:1.5;color:var(--ink-muted);min-height:42px}
-.plan .pp{margin-top:20px;display:flex;align-items:baseline;gap:8px}
-.plan .pp small{font:500 12px/1 var(--mono);color:var(--ink-subtle);text-transform:uppercase;letter-spacing:.06em}
-.plan .pp b{font:600 40px/1 var(--sans);letter-spacing:-.045em}
-.plan .pp span{font-size:13px;color:var(--ink-subtle)}
-.plan .pp-duo{margin-top:20px;display:grid;gap:10px}
-.plan .pp-duo .row{display:flex;flex-direction:column;gap:4px}
-.plan .pp-duo .row > div{display:flex;align-items:baseline;gap:8px}
-.plan .pp-duo small{font:500 12px/1 var(--mono);color:var(--ink-subtle);text-transform:uppercase;letter-spacing:.06em}
-.plan .pp-duo b{font:600 28px/1 var(--sans);letter-spacing:-.03em}
-.plan .pp-duo .row:first-child b{font-size:22px;letter-spacing:-.025em}
-.plan .pp-duo .row:only-child b{font-size:22px;letter-spacing:-.025em}
-.plan .pp-duo span{font-size:13px;color:var(--ink-subtle)}
-.plan ul{list-style:none;padding:0;margin:20px 0 24px;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:18px}
-.plan li{display:flex;gap:10px;align-items:center;font-size:14.5px;color:var(--ink)}
-.plan li svg{color:var(--signal-text);flex:none}
-.plan .pn{margin:8px 0 18px 26px;font-size:13px;line-height:1.45;color:var(--ink-muted)}
-.plan .btn{margin-top:auto;justify-content:center}
-#pricing{padding-block:40px 32px}
-#pricing>.wrap{filter:blur(10px);pointer-events:none;user-select:none}
-#pricing .h-lg{font-size:clamp(28px,3.2vw,44px);margin-top:12px}
-#pricing .lead{max-width:560px;margin-top:12px;font-size:16px}
-#pricing .plans{margin-top:22px;gap:14px}
-#pricing .plan{padding:24px 24px 22px;border-radius:18px}
-#pricing .plan h3{font-size:19px}
-#pricing .plan .pb{margin-top:8px;font-size:13.5px;line-height:1.45;min-height:0}
-#pricing .plan .pp{margin-top:16px}
-#pricing .plan .pp b{font-size:34px}
-#pricing .plan .pp-duo{margin-top:16px;gap:8px}
-#pricing .plan .pp-duo .row{gap:3px}
-#pricing .plan .pp-duo b{font-size:24px}
-#pricing .plan .pp-duo .row:first-child b,#pricing .plan .pp-duo .row:only-child b{font-size:20px}
-#pricing .plan ul{margin:16px 0 18px;gap:9px;padding-top:16px}
-#pricing .plan li{font-size:13.5px;line-height:1.4;gap:10px;align-items:flex-start}
-#pricing .plan li svg{width:15px;height:15px;margin-top:2px}
-#pricing .plan .pn{margin:6px 0 16px 25px;font-size:12.5px}
-#pricing .plan .btn{height:40px;font-size:13.5px}
-#pricing .plan .badge{top:-11px;padding:5px 10px;font-size:11px}
-@media (max-width:860px){.plans{grid-template-columns:1fr}.plan .pb{min-height:0}#pricing{padding-block:56px 48px}}
-
 #contact{position:relative}
 .c-side{position:absolute;z-index:4;top:calc(50% + 96px);right:max(0px,calc((100vw - 1400px)/2 - 120px));width:min(50vw,680px);height:min(86vh,680px);transform:translateY(-50%);overflow:visible;pointer-events:none}
 .cball{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -734,7 +685,7 @@ html{background:#060507}
 /* wide screens: scale the whole layout up in proportion instead of leaving empty margins */
 /* done with transform (not CSS zoom) so getBoundingClientRect and the element picker report real pixels; .zs is only set when --z > 1 */
 .zs section > .wrap,.zs .top .wrap{width:calc(100%/var(--z));transform:scale(var(--z))}
-.zs #hero > .wrap{width:min(48vw,560px);max-width:min(48vw,560px);transform:none}
+.zs #herotest > .wrap{width:min(48vw,560px);max-width:min(48vw,560px);transform:none}
 .zs .top .wrap{transform-origin:50% 0}
 .zs #process .wrap.pr-integr{left:0;right:0;width:calc(100%/var(--z));bottom:calc(60px*var(--z));transform-origin:50% 100%}
 .zs .hud{left:calc(clamp(16px,4vw,56px)*var(--z));bottom:calc((24px + env(safe-area-inset-bottom,0px))*var(--z));transform:scale(var(--z));transform-origin:0 100%}
@@ -882,7 +833,7 @@ html:not(.dev) #herotest,html:not(.dev) #nav a[href="#herotest"]{display:none!im
     <a class="brand" href="#hero" aria-label="elsomlabs home"><span class="wordmark" aria-hidden="true"><b>elsom</b>labs</span></a>
     <div class="top-end">
     <nav aria-label="Primary" id="nav">
-      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a><a href="#herotest">Hero test</a>
+      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#process">Process</a><a href="#contact">Contact</a><a href="#herotest">Hero test</a>
     </nav>
     </div>
   </div>
@@ -893,14 +844,13 @@ html:not(.dev) #herotest,html:not(.dev) #nav a[href="#herotest"]{display:none!im
 
 <main>
   <section id="hero" data-label="Intro">
-    <img class="hero-img" src="assets/hero-elsom-purple-right-2560.webp" srcset="assets/hero-elsom-purple-right-1600.webp 1600w, assets/hero-elsom-purple-right-2560.webp 2560w" sizes="100vw" width="2560" height="1090" loading="eager" fetchpriority="high" alt="">
-    <div class="ht-frame" aria-hidden="true"><img class="ht-bust" src="assets/herotest-bust.jpg" alt="" decoding="async"></div>
+    <div class="hero-top-scrim" aria-hidden="true"></div>
     <div class="wrap"><div class="col">
       <span class="eyebrow fade"><span class="brand">elsomlabs</span> <b>·</b> Chicago, IL <b>·</b> East Sussex, UK</span>
-      <h1 class="h-xl split"><span class="hline">You work <span class="grad">hard</span>,</span><span class="hline">your website should too.</span></h1>
-      <p class="lead fade">we design and build the websites and digital content your business relies on.</p>
+      <h1 class="h-xl split">Websites that win the <span class="grad">work</span>.</h1>
+      <p class="lead fade">we design and build the websites and media your business relies on.</p>
       <div class="ctas fade"><a class="btn btn-primary" href="#contact">Start a project <span class="arr">&rarr;</span></a><a class="btn btn-line" href="#work">See the work</a></div>
-      <span class="eyebrow fade"><b>●</b> Web Design · AI Generation</span>
+      <span class="eyebrow fade"><b>●</b> Websites · AI Generation</span>
     </div></div>
   </section>
 
@@ -909,7 +859,7 @@ html:not(.dev) #herotest,html:not(.dev) #nav a[href="#herotest"]{display:none!im
       <span class="eyebrow fade"><b>02</b> Services</span>
       <h2 class="h-lg split">what you need is what we do</h2>
       <div class="svc-list" id="svcList">
-        <div class="svc fade on"><span class="n">A</span><h3>Web design</h3><span class="k">Design · Build · CMS</span><p>Marketing sites that load fast, read well and are easy for your team to update. <a class="svc-go" href="#pricing">See pricing &rarr;</a></p></div>
+        <div class="svc fade on"><span class="n">A</span><h3>Web design</h3><span class="k">Design · Build · CMS</span><p>Marketing sites that load fast, read well and are easy for your team to update. <a class="svc-go" href="#contact">Discuss a website &rarr;</a></p></div>
         <div class="svc fade"><span class="n">B</span><h3>Automation</h3><span class="k">Integrations · Workflows</span><p>Connect the tools you already use and take the repetitive steps off your team's plate. <a class="svc-go" href="#contact">Discuss automation &rarr;</a></p></div>
       </div>
     </div>
@@ -967,22 +917,13 @@ html:not(.dev) #herotest,html:not(.dev) #nav a[href="#herotest"]{display:none!im
     </div>
   </section>
 
-  <section id="pricing" data-label="Pricing">
-    <div class="wrap">
-      <span class="eyebrow fade"><b>06</b> Pricing</span>
-      <h2 class="h-lg split">clear prices, no surprises</h2>
-      <p class="lead fade">A fixed quote after a free call. Every price includes design, build and launch.</p>
-      <div class="plans"><div class="plan fade"><h3>Launch</h3><p class="pb">Everything your business needs to establish a stronger online presence.</p><div class="pp-duo"><div class="row"><small>One-time development</small><div><b>$1,200</b><span>setup</span></div></div><div class="row"><small>Then</small><div><b>$149</b><span>/ month</span></div></div></div><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Custom-designed website, up to 5 pages</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Looks and works properly on phones, tablets and desktops</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Hosting, SSL certificate, backups and site maintenance included</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Basic on-page SEO so local customers can find you</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Up to 2 hours of content updates each month</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Email support with a reply within 24 hours</li></ul><a class="btn btn-line" href="#contact">Build my website <span class="arr">&rarr;</span></a></div><div class="plan fade hot"><span class="badge">Most popular</span><h3>Scale</h3><p class="pb">For growing businesses that want enquiries and bookings.</p><div class="pp-duo"><div class="row"><small>One-time development</small><div><b>$2,500</b><span>setup</span></div></div><div class="row"><small>Then</small><div><b>$249</b><span>/ month</span></div></div></div><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Everything in the Launch package</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Up to 15 pages, plus a blog you can publish to</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Google reviews, social media feeds and online booking connected to your site</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Ongoing SEO, Google Business Profile help and traffic tracking</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Up to 5 hours of content updates each month</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Monthly report on how your site is performing</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Priority email support with a reply within 24 to 48 hours</li></ul><p class="pn">Need more than 15 pages? Larger sites are quoted individually.</p><a class="btn btn-primary" href="#contact">Book a call <span class="arr">&rarr;</span></a></div><div class="plan fade"><h3>Software &amp; Automation</h3><p class="pb">For custom apps, portals and automation that run your business.</p><div class="pp-duo"><div class="row"><small>Project pricing</small><div><b>Custom quote</b><span>based on scope</span></div></div></div><ul><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Web apps and client portals</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Integrations with Google Workspace and the tools you already use</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Automated workflows that replace manual data entry and follow-ups</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>AI voice agents and process automation</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Quoted after a short discovery call</li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Ongoing support available</li></ul><a class="btn btn-line" href="#contact">Talk it through <span class="arr">&rarr;</span></a></div></div>
-    </div>
-  </section>
-
   <section id="contact" data-label="Contact">
     <div class="c-side">
     <div class="cball" id="cball" aria-hidden="true"></div>
     <aside class="c-audit fade"><b>We'll run a free audit on your existing site</b><p>We look at speed, mobile layout, SEO foundations, and whether visitors can actually find you and get in touch.</p><form id="auditForm" novalidate><input class="input" id="f-site" type="url" inputmode="url" autocomplete="url" placeholder="yoursite.com" aria-label="Your website"><button class="btn btn-line" type="submit">Request audit <span class="arr">&rarr;</span></button></form><span class="errmsg" id="e-site"></span></aside>
     </div>
     <div class="wrap"><div class="col">
-      <span class="eyebrow fade"><b>07</b> Contact</span>
+      <span class="eyebrow fade"><b>06</b> Contact</span>
       <h2 class="h-lg split">Let's build <span class="grad">something good</span></h2>
       <form id="form" novalidate class="fade">
         <div class="field"><span class="lbl" id="l-t">What do you need?</span>
@@ -1013,13 +954,14 @@ html:not(.dev) #herotest,html:not(.dev) #nav a[href="#herotest"]{display:none!im
   </section>
 
   <section id="herotest" data-label="Hero test">
-    <div class="hero-top-scrim" aria-hidden="true"></div>
+    <img class="hero-img" src="assets/hero-elsom-purple-right-2560.webp" srcset="assets/hero-elsom-purple-right-1600.webp 1600w, assets/hero-elsom-purple-right-2560.webp 2560w" sizes="100vw" width="2560" height="1090" loading="eager" fetchpriority="high" alt="">
+    <div class="ht-frame" aria-hidden="true"><img class="ht-bust" src="assets/herotest-bust.jpg" alt="" decoding="async"></div>
     <div class="wrap"><div class="col">
       <span class="eyebrow fade"><span class="brand">elsomlabs</span> <b>·</b> Chicago, IL <b>·</b> East Sussex, UK</span>
-      <h1 class="h-xl split">Websites that win the <span class="grad">work</span>.</h1>
-      <p class="lead fade">we design and build the websites and media your business relies on.</p>
+      <h1 class="h-xl split"><span class="hline">You work <span class="grad">hard</span>,</span><span class="hline">your website should too.</span></h1>
+      <p class="lead fade">we design and build the websites and digital content your business relies on.</p>
       <div class="ctas fade"><a class="btn btn-primary" href="#contact">Start a project <span class="arr">&rarr;</span></a><a class="btn btn-line" href="#work">See the work</a></div>
-      <span class="eyebrow fade"><b>●</b> Websites · AI Generation</span>
+      <span class="eyebrow fade"><b>●</b> Web Design · AI Generation</span>
     </div></div>
   </section>
 </main>
@@ -1208,8 +1150,8 @@ addEventListener('scroll',measure,{passive:true});addEventListener('resize',meas
     if(!dir)return;if(e.target.closest&&e.target.closest('button,a')&&k===' ')return;var y=scrollY;if(!busy&&((dir>0&&y>=lockEnd-2)||(dir<0&&y>lockEnd+2&&y-innerHeight*.6>lockEnd)))return;if(!busy&&dir<0&&y>lockEnd+2){e.preventDefault();glide(lockEnd);return}e.preventDefault();if(busy){pending=dir;return}if(inFree(scrollY,dir)){window.scrollBy({top:dir*innerHeight*.6,behavior:'smooth'});return}var t=next(dir);if(t)glide(t.y)});
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||!on())return;var id=a.getAttribute('href').slice(1),el=id&&document.getElementById(id);if(!el)return;
     var i=lockSecs.indexOf(el);if(i<0||i>=LOCKN)return;e.preventDefault();build();var y=i===0?0:(el.offsetHeight<=innerHeight*1.08?el.offsetTop+el.offsetHeight/2-innerHeight/2:el.offsetTop);glide(Math.max(0,y));history.replaceState(null,'','#'+id)});
-  /* gentle magnet for Process, Web design and Pricing (not a lock): Work is inside the hard lock above. Any wheel, key or touch cancels it. */
-  var swEls=['process','webdesign','pricing'].map(function(id){return document.getElementById(id)}).filter(Boolean),snapT=0,snapRaf=0;
+  /* gentle magnet for Process and Web design (not a lock): Work is inside the hard lock above. Any wheel, key or touch cancels it. */
+  var swEls=['process','webdesign'].map(function(id){return document.getElementById(id)}).filter(Boolean),snapT=0,snapRaf=0;
   function snapTo(ty){cancelAnimationFrame(snapRaf);var y0=scrollY,d=ty-y0,t0=performance.now(),D=reduce?0:320;
     if(!D){window.scrollTo({top:ty,behavior:'instant'});return}
     (function step(now){var f=Math.max(0,Math.min(1,(now-t0)/D));window.scrollTo({top:y0+d*(1-Math.pow(1-f,3)),behavior:'instant'});if(f<1)snapRaf=requestAnimationFrame(step)})(t0)}
@@ -1900,14 +1842,14 @@ var ok=null;try{ok=CrystalizedBall(el,{preset:'plasma',color:'#9333ea',size:.8,c
 <script>
 /* ---------- portfolio: featured preview + thumbs ---------- */
 var WORK=[
-  {name:'Shutter Velocita',type:'Website',live:true,img:'assets/work/shuttervelocita.jpg',url:'https://shuttervelocita.elsomlabs.com/',embed:'http://localhost:3001/?wheels=3',desc:'A portfolio site for a UK motorsport photographer, with trackside imagery, selected frames and a clear path to get in touch.'},
+  {name:'Shutter Velocita',type:'Website',live:true,img:'assets/work/shuttervelocita.jpg',url:'https://shuttervelocita.elsomlabs.com/',embed:'https://shuttervelocita.elsomlabs.com/?wheels=2',desc:'A portfolio site for a UK motorsport photographer, with trackside imagery, selected frames and a clear path to get in touch.'},
   {name:'Wexler Watches',type:'Website',live:true,img:'assets/work/wexler.jpg',url:'https://wexlerwatches.elsomlabs.com/',embed:'https://wexlerwatches.elsomlabs.com/',desc:'A marketing site for a UK watch reseller, with authenticity messaging, current listings and a contact enquiry form.'},
   {name:'Sole Supply',type:'Website',live:true,img:'assets/work/sneaker.jpg',url:'https://solesupply.elsomlabs.com',embed:'https://solesupply.elsomlabs.com',desc:'An online storefront for a sneaker reseller, featuring interactive elements, engaging listings and ecommerce functionality.'}
 ];
 (function(){
   var stage=document.getElementById('wkStage'),img=document.getElementById('wkImg'),live=document.getElementById('wkLive'),thumbs=document.getElementById('wkThumbs'),cap=document.getElementById('wkCap');
   if(!stage||!thumbs)return;
-  var n=WORK.length,cur=Math.max(0,WORK.map(function(p){return !!p.embed}).indexOf(true));
+  var n=WORK.length,cur=Math.max(0,WORK.map(function(p){return p.name==='Shutter Velocita'}).indexOf(true));
   var canEmbed=(function(){try{return window.top===window.self}catch(e){return false}})();
   if(n<2){thumbs.hidden=true;thumbs.innerHTML='';var nav=document.querySelector('.wk-nav');if(nav)nav.hidden=true}
   else{thumbs.hidden=false;thumbs.innerHTML=WORK.map(function(p,i){var liveBit=(p.embed&&canEmbed)?'<iframe class="wk-thumb-live" src="'+p.embed+'" tabindex="-1" aria-hidden="true" title=""></iframe>':'';return '<button class="wk-thumb" type="button" role="tab" data-i="'+i+'" aria-label="'+p.name+'" aria-selected="false"><img src="'+p.img+'" alt="" loading="lazy" draggable="false">'+liveBit+'</button>'}).join('')}
